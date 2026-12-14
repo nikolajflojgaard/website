@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc">
+<title id="title">The ski trip still crosses two availability gaps</title><desc id="desc">Denmark to Germany to Austria and Zell am See. Tesla lists Denmark for TAD availability, but not Germany or Austria, as of 14 December 2026. Schematic, not a navigation map.</desc>
+<rect width="1000" height="640" rx="24" fill="#102b40"/>
+<g font-family="system-ui,sans-serif"><text x="60" y="72" fill="#9ddbd8" font-size="19" letter-spacing="3">THE 2027 SKI-TRIP QUESTION</text><text x="60" y="121" fill="#fff" font-size="34" font-weight="700">The software has borders.</text>
+<path d="M110 205 V485" stroke="#7c9bad" stroke-width="6" stroke-dasharray="9 11"/>
+<circle cx="110" cy="210" r="16" fill="#88d9bb"/><circle cx="110" cy="340" r="16" fill="#f2bd78"/><circle cx="110" cy="470" r="16" fill="#f2bd78"/>
+<text x="155" y="205" fill="#fff" font-size="30" font-weight="700">Denmark</text><text x="155" y="238" fill="#88d9bb" font-size="23">Listed by Tesla · eligible vehicles</text>
+<text x="155" y="335" fill="#fff" font-size="30" font-weight="700">Germany</text><text x="155" y="368" fill="#f2bd78" font-size="23">Not on Tesla’s availability list</text>
+<text x="155" y="465" fill="#fff" font-size="30" font-weight="700">Austria → Zell am See</text><text x="155" y="498" fill="#f2bd78" font-size="23">Not on Tesla’s availability list</text>
+<path d="M700 488 L785 300 L843 408 L885 350 L954 488Z" fill="#32576b"/><path d="M756 364 L785 300 L818 361 L792 350 L779 368Z" fill="#e4f1ef"/>
+<text x="60" y="567" fill="#d5e5ee" font-size="20">Snapshot: 14 December 2026 · schematic, not to scale</text><text x="60" y="601" fill="#d5e5ee" font-size="20">A possible EU vote is not yet a cross-border rollout.</text></g></svg>
