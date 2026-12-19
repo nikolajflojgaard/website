@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+<title id="title">A proposal is not permission</title><desc id="desc">An agent interprets a request and proposes a change. Across an authority boundary, independent checks and an accountable owner decide whether execution proceeds. Missing evidence returns the work for clarification.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#233d43" stroke-width="2"/></marker></defs>
+<rect width="1440" height="810" fill="#f2eee5"/>
+<g font-family="Arial, sans-serif" fill="#233d43">
+<text x="80" y="100" font-size="20" letter-spacing="3">INTEGRATION / AUTHORITY BOUNDARY</text>
+<text x="80" y="172" font-size="54" font-weight="700">A proposal is not permission.</text>
+<text x="80" y="220" font-size="25">Give interpretation room. Keep authority explicit.</text>
+<rect x="80" y="310" width="340" height="220" rx="14" fill="#fffaf1" stroke="#233d43" stroke-width="3"/>
+<text x="110" y="356" font-size="19">01 / INTERPRET</text><text x="110" y="404" font-size="30" font-weight="700">Agent proposal</text><text x="110" y="450" font-size="23">Sources + assumptions</text><text x="110" y="487" font-size="23">Unknowns stay visible</text>
+<path d="M435 420H592" stroke="#233d43" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M530 280V590" stroke="#bc633f" stroke-width="3" stroke-dasharray="9 9"/>
+<rect x="610" y="310" width="350" height="220" rx="14" fill="#dce7df" stroke="#233d43" stroke-width="3"/>
+<text x="640" y="356" font-size="19">02 / ACCEPT OR RETURN</text><text x="640" y="404" font-size="30" font-weight="700">Checks + owner</text><text x="640" y="450" font-size="23">Inspect the evidence</text><text x="640" y="487" font-size="23">Record the decision</text>
+<path d="M975 420H1055" stroke="#233d43" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1075" y="310" width="285" height="220" rx="14" fill="#fffaf1" stroke="#233d43" stroke-width="3"/>
+<text x="1100" y="356" font-size="19">03 / ACT</text><text x="1100" y="404" font-size="30" font-weight="700">Execution</text><text x="1100" y="450" font-size="23">Within permission</text><text x="1100" y="487" font-size="23">With a receipt</text>
+<path d="M785 546V625H250V548" fill="none" stroke="#233d43" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="365" y="605" width="310" height="40" fill="#f2eee5"/><text x="385" y="633" font-size="22">Clarify / revise / stop</text>
+<text x="80" y="742" font-size="20">PROPOSED PATTERN · SCHEMA VALIDITY ≠ TASK CORRECTNESS</text>
+</g></svg>
